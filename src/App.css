@@ -1,0 +1,85 @@
+.contenedor {
+  width: 92%;
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 30px 0 45px;
+}
+
+.encabezado {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.encabezado h1 {
+  margin: 0 0 15px;
+  color: #1d3f91;
+  font-size: 38px;
+  letter-spacing: 1px;
+}
+
+.encabezado p {
+  margin: 0;
+  font-size: 20px;
+}
+
+.tarjeta {
+  background: #ffffff;
+  padding: 32px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta h2 {
+  color: #2458df;
+  margin-top: 0;
+  font-size: 30px;
+}
+
+.tarjeta p {
+  font-size: 20px;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo label {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.campo input {
+  padding: 14px 16px;
+  border: 1px solid #b7c7e7;
+  border-radius: 9px;
+  font-size: 20px;
+  outline: none;
+}
+
+.campo input:focus {
+  border-color: #2458df;
+  box-shadow: 0 0 0 3px rgba(36, 88, 223, 0.15);
+}
+
+.resultados p {
+  font-size: 21px;
+}
+
+@media (max-width: 700px) {
+  .formulario {
+    grid-template-columns: 1fr;
+  }
+
+  .encabezado h1 {
+    font-size: 30px;
+  }
+}
